@@ -422,7 +422,7 @@ listsize = (wsizex, 50)
 self["list"].instance.move(ePoint(0, textsize[1]))
 self["list"].instance.resize(eSize(*listsize))
 newwidth = wsize[0]
-self.instance.move(ePoint(orgpos.x() + (orgwidth - newwidth)/2, orgpos.y()))
+self.instance.move(ePoint(orgpos.x() + (orgwidth - newwidth)//2, orgpos.y()))
 		</applet>
 	</screen>
 	<screen name="About" position="180,100" size="360,400" title="About">
